@@ -1,0 +1,58 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="assets/css/reg.css">
+    <script src="assets/js/script.js"></script>
+    
+</head>
+<body>
+    <form name="regForm" onsubmit="return validateForm()" novalidate>
+        <div class="wrapper">
+            <div class="header">
+                <h1>REGISTER</h1>
+            </div>
+            
+            <div class="fullNameWrapper">
+                <label for="firstName">Name: </label>
+                <input type="text" placeholder="~ First Name" name="firstName" id="firstName" required>
+            
+                <label for="middleName"></label>
+                <input type="text" placeholder="~ Middle Name" name="middleName" id="middleName">
+
+                <label for="lastName"></label>
+                <input type="text" placeholder="~ Last Name" name="lastName" id="lastName" required>    
+            </div>
+
+            <label for="email">Email</label>
+            <input type="email" placeholder="~ sampleEmail@gmail.com" name="email" id="email" required>
+            
+            <label for="contactNum">Contact No.</label>
+            <input type="number" placeholder="~ 09123456789" name="contactNum" id="contactNum" required>
+            
+            <label for="idNum">ID No.</label>
+            <input type="text" placeholder="~ DIET-12-345" name="idNum" id="idNum" required>
+            
+            <div class="batchTech">
+                <label for="batch" class="batchTechLabel">Batch & Technology</label>
+                <div class="batchTechInputs">
+                    <input type="number" placeholder="~ Batch No." name="batch" id="batch" required>
+                    
+                    <select name="tech" id="tech" required>
+                        <option value="">~ Select Technology ~</option>
+                        <option value="Computer Engineering">Computer Engineering</option>
+                        <option value="Electrical Engineering">Electrical Engineering</option>
+                        <option value="Electronics Engineering">Electronics Engineering</option>
+                        <option value="Mechanical Engineering">Mechanical Engineering</option>
+                    </select>
+                </div>
+            </div>
+            <button type="submit">Submit</button>
+        </div>
+    </form>
+    
+</body>
+
+</html>
+
